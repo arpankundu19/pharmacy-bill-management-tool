@@ -1,0 +1,4 @@
+=== Arpan Pharmacy Bill ===
+Paracetamol x15 = $3210.00
+Discount Applied: $321.00
+Total Amount: $2889.00
